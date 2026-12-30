@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">IkBrawl</string>
+    <string name="bot_service_description">Служба управления для бота IkBrawl (жесты и тапы)</string>
+</resources>
